@@ -1,0 +1,4 @@
+db.url=jdbc:postgresql://localhost:5432/mediscan
+db.username=postgres
+db.password=admin123
+db.driver=org.postgresql.Driver

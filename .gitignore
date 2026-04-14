@@ -1,0 +1,47 @@
+# Build output
+target/
+
+# IDE
+.classpath
+.project
+.settings/
+.vscode/
+.cursor/
+.agents/
+.github/
+
+# Large binary libraries (JARs)
+lib/*.jar
+
+# Database files
+data/*.db
+data/*.trace.db
+
+# Logs
+*.log
+app_output.txt
+app_launch.txt
+app_launch_err.txt
+build_output.txt
+compile_output.txt
+compile_after_imports.txt
+compile_errors.txt
+compile2.txt
+errors.txt
+exec_error.txt
+maven_output.txt
+maven_output2.txt
+maven_output3.txt
+run.txt
+run_cmd.log
+run_app_fixed.log
+query_results_fresh.txt
+sources.txt
+
+# Bat/script output
+NO
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store

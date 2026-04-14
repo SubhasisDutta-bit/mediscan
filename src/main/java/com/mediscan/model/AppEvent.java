@@ -1,0 +1,15 @@
+package com.mediscan.model;
+
+/**
+ * Application event types for EventBus communication Used to trigger live UI
+ * updates across panels when data changes
+ */
+public enum AppEvent {
+    MEMBERS_UPDATED, PRESCRIPTION_ADDED, PRESCRIPTION_UPDATED, PRESCRIPTION_DELETED, MEDICATION_PLAN_SYNCED,
+    REFRESH_ALL,
+
+    // New events
+    BMI_RECORD_ADDED, BMI_RECORD_UPDATED, BMI_RECORD_DELETED, HEALTH_ISSUE_ADDED, HEALTH_ISSUE_UPDATED,
+    HEALTH_ISSUE_DELETED, MEDICATION_ADDED, MEDICATION_UPDATED, MEDICATION_DELETED, MEMBER_ADDED, MEMBER_DELETED,
+    SETTINGS_UPDATED
+}
